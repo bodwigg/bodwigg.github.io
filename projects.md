@@ -16,9 +16,9 @@ Time flies - 40 years in business. Listed below in chronological order are selec
 * KulturNav 2. The new version (as Manager/Project Lead)
 * KulturNav, releases: 1.12.10 - 1.12.18 (as Manager/Project Lead)
 * app.arkeologi.org - app concept, PoC (as Manager/Project Lead)
+* eKultur Annotations - extending the eKultur domain model with annotation data on images, documents, audio, video and 3D models (concept development, modelling, PoC)
 * eKultur Documents - scanned historical documents in a museum context (concept development)
 * Document AI - OCR/HTR/APE in Dokumentlagret (as Manager/Project Lead) for Nordiska museet
-* eKultur Annotations - extending the eKultur domain model with annotation data (concept development and modelling)
 * Preparedness for crises and war in museums (concept development)
 * [Performing Arts Repertoire Database](https://kulturnav.org/project/repertoardatabasen), migration/data transformation project (34 500 scene performances, 19 500 works and 6 500 performers) for The National Collections of Music, Theatre and Dance, Stockholm.
 * [Musical instruments from Musical instrument museums online (MIMO)](https://kulturnav.org/e0a3622b-74ab-423d-93b7-4be5815902d8) data transformation.
