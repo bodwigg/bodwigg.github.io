@@ -43,7 +43,7 @@ A selection of some of my [favourite photographs](portfolio.md).
 
 ## Flickr
 
-I’ve been using Flickr since 2007 and love the site. All my public Flickr photos in [one archive](/flickr-archive/). View my georeferenced photos on a [map](/flickr-archive/?geo=1) in the archive.
+I’ve been using Flickr since 2007 and love the site. All my public Flickr photos in [one archive](/flickr-archive/) and on a [map](/flickr-archive/?geo=1).
 
 * [My Flickr Page](https://www.flickr.com/photos/ulfbodin/)
 * [My Flickr Data Lifeboat Showcase](https://datalifeboat.flickr.org/showcase) with some images captured around my home: [Uppsala at Home – A Neighbourhood Archive](https://datalifeboat.flickr.org/dl-showcase/Ulf_Bodin-Upsala/README.html)
