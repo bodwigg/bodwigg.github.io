@@ -15,7 +15,8 @@ Time flies - 40 years in business. Listed below in chronological order are selec
 
 * KulturNav 2. The new version (as Manager/Project Lead)
 * KulturNav, releases: 1.12.10 - 1.12.18 (as Manager/Project Lead)
-* app.arkeologi.org - app concept, PoC (as Manager/Project Lead)
+* arkeologi.org - app concept, PoC, based on Radius 2 (as Manager/Project Lead)
+* Radius 2 – a FastAPI-based public search app for KulturNav data (concept development / PoC)
 * eKultur Annotations - extending the eKultur domain model with annotation data on images, documents, audio, video and 3D models (concept development, modelling, PoC)
 * eKultur Documents - scanned historical documents in a museum context (concept development)
 * Document AI - OCR/HTR/APE in Dokumentlagret (as Manager/Project Lead) for Nordiska museet
