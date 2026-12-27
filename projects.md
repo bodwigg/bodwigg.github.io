@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Projects
+title: Work
 ---
 
 [Home](index.md) · [Work](projects.md) · [Photography](photography.md)
