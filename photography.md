@@ -3,7 +3,7 @@ layout: page
 title: Photography — Ulf Bodin
 ---
 
-[Home](index.md) · [Projects](projects.md) · [Photography](photography.md)
+[Home](index.md) · [Work](projects.md) · [Photography](photography.md)
 
 # Photography
 
