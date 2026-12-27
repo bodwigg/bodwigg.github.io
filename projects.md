@@ -3,9 +3,9 @@ layout: page
 title: Projects
 ---
 
-[Home](index.md) · [Projects](projects.md) · [Photography](photography.md)
+[Home](index.md) · [Work](projects.md) · [Photography](photography.md)
 
-## Projects and larger Data Migration Projects & Dataset Transformations
+## Work
 
 Time flies - 40 years in business. Listed below in chronological order are selected projects and major data migration and dataset transformation projects:
 
