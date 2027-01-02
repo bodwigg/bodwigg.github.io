@@ -24,9 +24,9 @@ th { color: #fff; }
 
 German Riesling gives the most flavourful and exciting wines I know. Four out of five non-sparkling wines we drink at home are German Rieslings. They are also still affordable. Ordinary mortals can buy wine from nearly every grower, apart from the most exclusive bottles from the most fashionable names. 
 
-I think the price rise has only just begun. Prices for GG (Grosses Gewächs, the dry "grand cru") have more than doubled between my first bottles and now, and dry German Riesling keeps getting more popular. Buy now, and put some away.
+I think the price rise has only just begun. Prices for GG (Grosses Gewächs, the dry "grand cru") have more than doubled since my first bottles, and dry German Riesling keeps getting more popular. Buy now, and put some away.
 
-Price increase: von Winning's Forster Ungeheuer GG and Ruppertsberger Reiterpfad (Erste Lage, "premier cru"), and Georg Breuer's Rauenthaler Nonnenberg. Prices are in SEK per 75 cl bottle.
+Three examples: von Winning's Forster Ungeheuer GG and Ruppertsberger Reiterpfad (1G, Erste Lage, "premier cru"), and Georg Breuer's Rauenthaler Nonnenberg. Prices are in SEK per 75 cl bottle.
 
 | Vintage | Ungeheuer | Reiterpfad | Nonnenberg |
 |---|--:|--:|--:|
@@ -43,7 +43,7 @@ Price increase: von Winning's Forster Ungeheuer GG and Ruppertsberger Reiterpfad
 | 2022 | 479 | 249 | 849 |
 | 2023 | 489 | 279 | 949 |
 | 2024 | 539 | 289 | 999 |
-| **Change** | **+108 %** | **+45 %** | **+122 %** |
+| **Change** | **+108%** | **+45%** | **+122%** |
 
 
 ## Four phases in the life of a dry Riesling
@@ -101,20 +101,20 @@ Riesling is a universal wine, and it often blossoms with food. In our household 
 
 Big, powerful, flavourful dry Riesling with a lot of everything. Ignore labels that say "as an aperitif, or with fish and shellfish". This handles any food, from delicate fish to Asian stews with chilli.
 
-- **Georg Mosbacher** (Pfalz): power and fruit. Hard to find in Sweden, so I look to Vinmonopolet, our neighbours in the west.
-- **von Winning** (Pfalz): often barrel-aged, oaky and full of flavour.
-- **Philipp Kuhn** (Pfalz): often high in acidity and perhaps a little lighter, but fruity. In recent years the wines have been very reductive and "smoky", so I don't buy Kuhn as often as I used to.
-- **Georg Breuer** (Rheingau): often leans towards the next group.
+- **Georg Mosbacher** (Pfalz): power and fruit. Hard to find in Sweden, so I look to Vinmonopolet.no, our neighbours in the west. Try Forster Pechstein.
+- **von Winning** (Pfalz): often barrel-aged, oaky and full of flavour. Try Forster Ungeheuer, or Marmar from the same vineyard if you can afford it.
+- **Philipp Kuhn** (Pfalz): often high in acidity and perhaps a little lighter, but fruity. In recent years the wines have been very reductive and "smoky", so I don't buy Kuhn as often as I used to. Try Laumersheimer vom Kalksteinfels 1G, and decant it.
+- **Georg Breuer** (Rheingau): often leans towards the next group. Try Rauenthaler Nonnenberg, or as a budget alternative, Terra Montosa.
 
 ### Acid bombs
 
 Bone-dry Riesling with steely acidity and pointed, stony, fantastic fruit. Drink them with fish, chicken and anything else that gains from a lot of acidity, or just as they are. Mine come mainly from Nahe and Rheinhessen.
 
-- **Schäfer-Fröhlich** (Nahe): a good deal of wild funk on the nose.
-- **Dönnhoff** (Nahe): elegance, acidity and fruit in perfect balance.
-- **Emrich-Schönleber** (Nahe): needs long ageing.
+- **Schäfer-Fröhlich** (Nahe): a good deal of wild funk on the nose. Try any GG, my favs are the Felsen*.
+- **Dönnhoff** (Nahe): elegance, acidity and fruit in perfect balance. Try the Niederhausen Hermannshöhle.
+- **Emrich-Schönleber** (Nahe): needs long ageing. Try the Monzinger Halenberg.
 - **Wagner-Stempel** (Rheinhessen): always buy the Siefersheimer vom Porphyr. Excellent year after year, at a good price.
-- **Wittmann** (Rheinhessen): everything is good, from the basic wine to the top.
+- **Wittmann** (Rheinhessen): everything is good, from the basic wine to the top. Try the Estate Trocken
 
 ### Fruit bombs
 
