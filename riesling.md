@@ -114,7 +114,7 @@ Bone-dry Riesling with steely acidity and pointed, stony, fantastic fruit. Drink
 - **Dönnhoff** (Nahe): elegance, acidity and fruit in perfect balance. Try the Niederhausen Hermannshöhle.
 - **Emrich-Schönleber** (Nahe): needs long ageing. Try the Monzinger Halenberg.
 - **Wagner-Stempel** (Rheinhessen): always buy the Siefersheimer vom Porphyr. Excellent year after year, at a good price.
-- **Wittmann** (Rheinhessen): everything is good, from the basic wine to the top. Try the Estate Trocken
+- **Wittmann** (Rheinhessen): everything is good, from the basic wine to the top. Try the Estate Trocken.
 
 ### Fruit bombs
 
